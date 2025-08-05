@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Hobbies - Romance & Fantasia</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vue/3.3.4/vue.global.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vue-router/4.2.4/vue-router.global.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navegação -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h2>✨ Romance & Fantasia</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <router-link to="/" class="nav-link">🏠 Home</router-link>
+                    </li>
+                    <li class="nav-item">
+                        <router-link to="/livros" class="nav-link">📚 Livros</router-link>
+                    </li>
+                    <li class="nav-item">
+                        <router-link to="/filmes" class="nav-link">🎬 Filmes</router-link>
+                    </li>
+
+                    <li class="nav-item">
+                        <router-link to="/recomendacoes" class="nav-link">💫 Recomendações</router-link>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Conteúdo das Rotas -->
+        <main class="main-content">
+            <router-view></router-view>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>✨ Explorando mundos mágicos através de livros e filmes ✨</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
